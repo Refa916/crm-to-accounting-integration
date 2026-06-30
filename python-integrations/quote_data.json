@@ -1,0 +1,17 @@
+{
+  "quote_id": "7472573000000691085",
+  "subject": "Emergency Meal Delivery - Quote 001",
+  "stage": "Draft",
+  "grand_total": 600,
+  "contact_name": "Kris Marrier (Sample)",
+  "account_name": "King (Sample)",
+  "created_time": "2026-06-23T21:25:43-07:00",
+  "line_items": [
+    {
+      "product_name": "Emergency Meal Pakage",
+      "quantity": 50,
+      "unit_price": 12,
+      "total": 600
+    }
+  ]
+}
